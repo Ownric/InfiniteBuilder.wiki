@@ -60,10 +60,10 @@ Will get done with the speed choosing feature will will teach me about how to im
 Will be finished with MVP and will work on small polishes and potentially adding new features.
 
 #### Week 3
-Working on new features or bug fixing and polishing if I have time but that is not top priority. 
+Adding at least 3 new obstacles and adding a feature that allows the player to change the rate at which obstacles spawn. Along with this I will be adding graphics for button and obstacles or at least coming up with ideas for the theme of the art. If I have time, I am going to add a new control scheme.
 
 #### Week 4
-Polishing and adding new graphics and bug fixing if something goes wrong. And if I have time, adding new features but most likely not because I would probably have to add features for this aswell. 
+Polishing and adding new graphics and bug fixing if something goes wrong. And if I have time, adding new features but most likely not because I would probably have to add features for this as well. 
 
 #### Week 5
 Finish polishing and hopefully have all new features added and functioning.
