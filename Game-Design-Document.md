@@ -63,7 +63,7 @@ Will be finished with MVP and will work on small polishes and potentially adding
 Adding at least 3 new obstacles. Along with this I will be adding graphics for button and obstacles or at least coming up with ideas for the theme of the art. If I have time, I am going to add a new control scheme.
 
 #### Week 4
-Polishing and adding new graphics and bug fixing if something goes wrong. And if I have time, adding new features but most likely not because I would probably have to add features for this as well. 
+Polishing and adding new graphics and bug fixing if something goes wrong. Adding some color to the game. Adding animations to buttons and potentially changing the structure of the app (moving buttons around).
 
 #### Week 5
 Finish polishing and hopefully have all new features added and functioning.
